@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing - TaskIT org</title>
+  <meta name="description" content="Simple, transparent pricing for every team size. No hidden fees. Start free, upgrade anytime.">
+  <link rel="canonical" href="https://www.taskitorg.com/pricing.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaskIT org">
+  <meta property="og:title" content="Pricing - TaskIT org">
+  <meta property="og:description" content="Simple, transparent pricing for every team size. No hidden fees. Start free, upgrade anytime.">
+  <meta property="og:url" content="https://www.taskitorg.com/pricing.html">
+  <meta property="og:image" content="https://www.taskitorg.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pricing - TaskIT org">
+  <meta name="twitter:description" content="Simple, transparent pricing for every team size. No hidden fees. Start free, upgrade anytime.">
+  <meta name="twitter:image" content="https://www.taskitorg.com/og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="index.html" class="logo">TaskIT <span>org</span></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="pricing.html" class="active">Pricing</a>
+      <a href="contact.html" class="btn btn--sm">Get Started &rarr;</a>
+    </nav>
+    <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <div class="chip">Pricing</div>
+    <h1>Plans for first-time delegators and fast-growing teams</h1>
+    <p>Simple plans with no hidden fees, no per-task charges, and no long-term contracts. Updated pricing is now live, so you can start small, scale up, and keep your focus on the work that moves the needle.</p>
+  </div>
+</section>
+
+<!-- PLANS -->
+<section class="section">
+  <div class="container">
+
+    <div class="pricing-toggle reveal">
+      <span>Monthly</span>
+      <label class="toggle-switch">
+        <input type="checkbox" id="billingToggle" onchange="toggleBilling()">
+        <span class="toggle-slider"></span>
+      </label>
+      <span>Annual <span class="save-badge">Save 10%</span></span>
+    </div>
+
+    <div class="plans">
+      <div class="plan reveal">
+        <h3>Starter</h3>
+        <p class="plan__desc">For freelancers and solo founders getting started with delegation</p>
+        <div class="plan__price" id="price-starter">$57.29<span>/mo</span></div>
+        <div class="plan__billed" id="billed-starter">Billed monthly</div>
+        <ul class="plan__features">
+          <li>20 tasks per month</li>
+          <li>1 business-day turnaround</li>
+          <li>Email &amp; chat support</li>
+          <li>Research &amp; admin tasks</li>
+          <li>Travel booking</li>
+          <li>Writing &amp; drafting (5 tasks/mo)</li>
+          <li class="missing">Dedicated assistant</li>
+          <li class="missing">Priority handling</li>
+          <li class="missing">Weekend support</li>
+          <li class="missing">Team seats</li>
+        </ul>
+        <a href="contact.html?plan=starter" class="btn btn--outline btn--full">Get started free</a>
+        <p class="form-note plan__note">First task always free</p>
+      </div>
+
+      <div class="plan plan--featured reveal">
+        <div class="plan__badge">Most Popular</div>
+        <h3>Pro</h3>
+        <p class="plan__desc">For growing businesses and busy executives who need more</p>
+        <div class="plan__price" id="price-pro">$175.21<span>/mo</span></div>
+        <div class="plan__billed" id="billed-pro">Billed monthly</div>
+        <ul class="plan__features">
+          <li>Unlimited tasks</li>
+          <li>Same-day turnaround (most tasks)</li>
+          <li>Priority support</li>
+          <li>All service categories</li>
+          <li>Dedicated assistant</li>
+          <li>Weekend support</li>
+          <li>Slack integration</li>
+          <li>Monthly strategy call</li>
+          <li class="missing">Multiple assistants</li>
+          <li class="missing">Team seats</li>
+        </ul>
+        <a href="contact.html?plan=pro" class="btn btn--full">Get started free</a>
+        <p class="form-note plan__note">First task always free</p>
+      </div>
+
+      <div class="plan reveal">
+        <h3>Team</h3>
+        <p class="plan__desc">For organizations with high-volume or multi-person needs</p>
+        <div class="plan__price" id="price-team">$470.61<span>/mo</span></div>
+        <div class="plan__billed" id="billed-team">Billed monthly</div>
+        <ul class="plan__features">
+          <li>Unlimited tasks</li>
+          <li>&lt;2 hour turnaround</li>
+          <li>24/7 dedicated support</li>
+          <li>All service categories</li>
+          <li>3 dedicated assistants</li>
+          <li>24/7 weekend support</li>
+          <li>All integrations</li>
+          <li>Weekly strategy call</li>
+          <li>5 team seats</li>
+          <li>Custom workflows</li>
+        </ul>
+        <a href="contact.html?plan=team" class="btn btn--outline btn--full">Get started free</a>
+        <p class="form-note plan__note">First task always free</p>
+      </div>
+    </div>
+
+    <div class="pricing-custom reveal">
+      <p>Need something custom? <a href="contact.html">Contact us for Enterprise pricing</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARE TABLE -->
+<section class="section section--alt">
+  <div class="container">
+    <div class="section__header reveal">
+      <h2 class="section__title">Compare all features</h2>
+    </div>
+    <div class="comparison-table-wrap reveal">
+      <table class="comparison-table compare-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Starter</th>
+            <th class="featured-col">Pro</th>
+            <th>Team</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td colspan="4" class="comparison-table__group">Task Volume</td></tr>
+          <tr>
+            <td>Monthly task limit</td>
+            <td>20 tasks</td>
+            <td class="featured-col">Unlimited</td>
+            <td>Unlimited</td>
+          </tr>
+          <tr>
+            <td>Rush tasks</td>
+            <td><span class="dash">-</span></td>
+            <td class="featured-col"><span class="check">Yes</span></td>
+            <td><span class="check">Yes</span></td>
+          </tr>
+          <tr>
+            <td>Concurrent tasks</td>
+            <td>1</td>
+            <td class="featured-col">3</td>
+            <td>10</td>
+          </tr>
+          <tr><td colspan="4" class="comparison-table__group">Speed &amp; Availability</td></tr>
+          <tr>
+            <td>Turnaround time</td>
+            <td>1 business day</td>
+            <td class="featured-col">Same day</td>
+            <td>&lt;2 hours</td>
+          </tr>
+          <tr>
+            <td>Weekend support</td>
+            <td><span class="dash">-</span></td>
+            <td class="featured-col"><span class="check">Yes</span></td>
+            <td><span class="check">Yes</span></td>
+          </tr>
+          <tr>
+            <td>24/7 coverage</td>
+            <td><span class="dash">-</span></td>
+            <td class="featured-col"><span class="dash">-</span></td>
+            <td><span class="check">Yes</span></td>
+          </tr>
+          <tr><td colspan="4" class="comparison-table__group">Team &amp; Assistant</td></tr>
+          <tr>
+            <td>Dedicated assistant</td>
+            <td><span class="dash">-</span></td>
+            <td class="featured-col"><span class="check">Yes</span></td>
+            <td><span class="check">Yes (3 assistants)</span></td>
+          </tr>
+          <tr>
+            <td>Team seats</td>
+            <td>1</td>
+            <td class="featured-col">1</td>
+            <td>5</td>
+          </tr>
+          <tr>
+            <td>Strategy calls</td>
+            <td><span class="dash">-</span></td>
+            <td class="featured-col">Monthly</td>
+            <td>Weekly</td>
+          </tr>
+          <tr><td colspan="4" class="comparison-table__group">Services</td></tr>
+          <tr>
+            <td>Research &amp; analysis</td>
+            <td><span class="check">Yes</span></td>
+            <td class="featured-col"><span class="check">Yes</span></td>
+            <td><span class="check">Yes</span></td>
+          </tr>
+          <tr>
+            <td>Travel &amp; logistics</td>
+            <td><span class="check">Yes</span></td>
+            <td class="featured-col"><span class="check">Yes</span></td>
+            <td><span class="check">Yes</span></td>
+          </tr>
+          <tr>
+            <td>Scheduling &amp; admin</td>
+            <td><span class="check">Yes</span></td>
+            <td class="featured-col"><span class="check">Yes</span></td>
+            <td><span class="check">Yes</span></td>
+          </tr>
+          <tr>
+            <td>Writing &amp; drafting</td>
+            <td>5 tasks/mo</td>
+            <td class="featured-col"><span class="check">Unlimited</span></td>
+            <td><span class="check">Unlimited</span></td>
+          </tr>
+          <tr>
+            <td>Event planning</td>
+            <td><span class="dash">-</span></td>
+            <td class="featured-col"><span class="check">Yes</span></td>
+            <td><span class="check">Yes</span></td>
+          </tr>
+          <tr>
+            <td>Custom workflows</td>
+            <td><span class="dash">-</span></td>
+            <td class="featured-col"><span class="dash">-</span></td>
+            <td><span class="check">Yes</span></td>
+          </tr>
+          <tr><td colspan="4" class="comparison-table__group">Security &amp; Compliance</td></tr>
+          <tr>
+            <td>NDA &amp; confidentiality</td>
+            <td><span class="check">Yes</span></td>
+            <td class="featured-col"><span class="check">Yes</span></td>
+            <td><span class="check">Yes</span></td>
+          </tr>
+          <tr>
+            <td>Custom NDA</td>
+            <td><span class="dash">-</span></td>
+            <td class="featured-col"><span class="check">Yes</span></td>
+            <td><span class="check">Yes</span></td>
+          </tr>
+          <tr>
+            <td>SOC 2 / GDPR</td>
+            <td><span class="check">Yes</span></td>
+            <td class="featured-col"><span class="check">Yes</span></td>
+            <td><span class="check">Yes</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="section">
+  <div class="container container--narrow">
+    <div class="testimonial-card testimonial-card--spotlight reveal">
+      <div class="testimonial-card__stars">*****</div>
+      <p class="testimonial-card__quote">We switched from a $6,000/month executive assistant firm to TaskIT org Team plan at $470.61 and honestly got better results. The speed is unreal and I've never had to ask for something twice.</p>
+      <div class="testimonial-card__author">
+        <img class="testimonial-card__avatar testimonial-card__avatar--lg" src="https://i.pravatar.cc/80?img=15" alt="Ryan Cho">
+        <div>
+          <div class="testimonial-card__name">Ryan Cho</div>
+          <div class="testimonial-card__role">CEO, Cascade Labs - Team Plan</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING FAQ -->
+<section class="section section--alt">
+  <div class="container">
+    <div class="section__header reveal">
+      <div class="chip">FAQ</div>
+      <h2 class="section__title">Pricing questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-item__q">What counts as a "task"? <span class="faq-icon">+</span></button>
+        <div class="faq-item__a"><p>A task is any discrete request - booking a flight, researching competitors, drafting an email, etc. Complex projects (e.g., "plan my entire product launch") may be broken into multiple tasks by your assistant, and we'll let you know upfront.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-item__q">Is my first task really free? <span class="faq-icon">+</span></button>
+        <div class="faq-item__a"><p>Yes - for every new account, we'll handle your first task completely free, no card required. It's our way of proving our value before you commit. After that, you'll choose a plan to continue.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-item__q">Can I upgrade or downgrade my plan mid-month? <span class="faq-icon">+</span></button>
+        <div class="faq-item__a"><p>Yes. Upgrades take effect immediately and you'll be charged a prorated amount. Downgrades take effect at the end of your current billing period. No penalties or fees apply.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-item__q">What payment methods do you accept? <span class="faq-icon">+</span></button>
+        <div class="faq-item__a"><p>We accept all major credit cards (Visa, Mastercard, Amex, Discover), as well as ACH bank transfer for annual plans. Enterprise clients can request invoice-based payment.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-item__q">Do unused tasks roll over? <span class="faq-icon">+</span></button>
+        <div class="faq-item__a"><p>On the Starter plan, unused tasks expire at the end of each month - they don't roll over. Pro and Team plans are unlimited, so this doesn't apply.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="cta__inner">
+    <h2>Start with a free task today</h2>
+    <p>No credit card, no contracts. Just tell us what you need done and we'll show you what we can do.</p>
+    <form class="cta__form" onsubmit="submitNewsletter(event)">
+      <input type="email" name="email" placeholder="Enter your work email" required />
+      <button type="submit" class="btn btn--white">Try Free</button>
+    </form>
+    <div class="cta__features">
+      <span>No credit card needed</span>
+      <span>First task free</span>
+      <span>Cancel anytime</span>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="index.html" class="logo">TaskIT <span>org</span></a>
+        <p>The world's most reliable task delegation service. Tell us what you need done - we'll make it happen.</p>
+        <div class="footer__social">
+          <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="Twitter"></a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+          <a href="https://www.instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram">ig</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Product</h4>
+        <a href="services.html">Services</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="index.html#how">How It Works</a>
+        <a href="integrations.html">Integrations</a>
+      </div>
+      <div class="footer__col">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="blog.html">Blog</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer__col">
+        <h4>Resources</h4>
+        <a href="help.html">Help Center</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="status.html">Status</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 TaskIT org. All rights reserved.</p>
+      <div class="footer__badges">
+        <span class="badge">SOC 2 Compliant</span>
+        <span class="badge">GDPR Ready</span>
+        <span class="badge">256-bit SSL</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="main.js"></script>
+</body>
+</html>

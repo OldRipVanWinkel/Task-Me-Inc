@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - TaskIT org</title>
+  <meta name="description" content="Get in touch with TaskIT org. Submit a task, ask a question, or find out which plan is right for you.">
+  <link rel="canonical" href="https://www.taskitorg.com/contact.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaskIT org">
+  <meta property="og:title" content="Contact Us - TaskIT org">
+  <meta property="og:description" content="Get in touch with TaskIT org. Submit a task, ask a question, or find out which plan is right for you.">
+  <meta property="og:url" content="https://www.taskitorg.com/contact.html">
+  <meta property="og:image" content="https://www.taskitorg.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact Us - TaskIT org">
+  <meta name="twitter:description" content="Get in touch with TaskIT org. Submit a task, ask a question, or find out which plan is right for you.">
+  <meta name="twitter:image" content="https://www.taskitorg.com/og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="index.html" class="logo">TaskIT <span>org</span></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html" class="btn btn--sm active">Get Started &rarr;</a>
+    </nav>
+    <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <div class="chip">Get in Touch</div>
+    <h1>Let's get your work done faster</h1>
+    <p>Submit your first task, ask us a question, or tell us about your team's needs. We usually reply within one business hour and we keep the process refreshingly simple.</p>
+  </div>
+</section>
+
+<!-- CONTACT MAIN -->
+<section class="section">
+  <div class="container contact-layout">
+
+    <!-- FORM -->
+    <div class="contact-form-wrap reveal">
+      <h2>Submit a task or message</h2>
+      <p>Tell us exactly what you need. The more detail you give, the faster we can get started and the better the result will be.</p>
+
+      <!-- Step indicators -->
+      <div class="step-indicators" id="stepIndicators">
+        <div class="step-dot active" id="dot-1"></div>
+        <div class="step-dot" id="dot-2"></div>
+        <div class="step-dot" id="dot-3"></div>
+      </div>
+
+      <form id="contactForm" onsubmit="submitContactForm(event)">
+
+        <!-- STEP 1 -->
+        <div class="form-step active" id="step-1">
+          <h3>Step 1 of 3 - About you</h3>
+          <div class="form-grid">
+            <div class="form-grid form-grid--2">
+              <div class="field">
+                <label for="firstName">First name *</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Jane" required>
+              </div>
+              <div class="field">
+                <label for="lastName">Last name *</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Smith" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="email">Work email *</label>
+              <input type="email" id="email" name="email" placeholder="jane@company.com" required>
+            </div>
+            <div class="field">
+              <label for="company">Company name</label>
+              <input type="text" id="company" name="company" placeholder="Acme Corp">
+            </div>
+            <div class="field">
+              <label for="role">Your role</label>
+              <select id="role" name="role">
+                <option value="">Select your role</option>
+                <option>Founder / CEO</option>
+                <option>Executive</option>
+                <option>Manager</option>
+                <option>Freelancer</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="teamSize">Team size</label>
+              <select id="teamSize" name="teamSize">
+                <option value="">Select team size</option>
+                <option>Just me</option>
+                <option>2-10 people</option>
+                <option>11-50 people</option>
+                <option>51-200 people</option>
+                <option>200+ people</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-step-actions">
+            <span></span>
+            <button type="button" class="btn" onclick="nextStep(2)">Continue &rarr;</button>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="form-step" id="step-2">
+          <h3>Step 2 of 3 - Your task or question</h3>
+          <div class="form-grid">
+            <div class="field">
+              <label for="topic">What do you need help with? *</label>
+              <select id="topic" name="topic" required>
+                <option value="">Select a category</option>
+                <option>Submit a task to be done</option>
+                <option>Research &amp; Analysis</option>
+                <option>Travel &amp; Logistics</option>
+                <option>Scheduling &amp; Admin</option>
+                <option>Writing &amp; Drafting</option>
+                <option>Shopping &amp; Sourcing</option>
+                <option>Event Planning</option>
+                <option>Pricing / Plan question</option>
+                <option>Technical / Integration question</option>
+                <option>Partnership enquiry</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Describe what you need *</label>
+              <textarea id="message" name="message" rows="6" class="textarea--tall" placeholder="Be as detailed as you like. The more context you give, the faster we can help.&#10;&#10;E.g., 'I need someone to research the top 5 CRM tools for a 20-person SaaS company, compare pricing and integrations, and summarise in a Google Doc by end of day.'" required></textarea>
+              <p class="form-note">Plain English is perfect. No special format required.</p>
+            </div>
+            <div class="field">
+              <label for="deadline">When do you need this by?</label>
+              <select id="deadline" name="deadline">
+                <option value="">Select a timeframe</option>
+                <option>ASAP (within 2 hours)</option>
+                <option>Today</option>
+                <option>Tomorrow</option>
+                <option>This week</option>
+                <option>No rush - whenever</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="attachments">Attach any relevant files or links</label>
+              <input type="text" id="attachments" name="attachments" placeholder="Paste a Google Drive link, Dropbox URL, or note the file name">
+              <p class="form-note">You can also forward us emails or share files after we reply.</p>
+            </div>
+          </div>
+          <div class="form-step-actions">
+            <button type="button" class="btn btn--ghost" onclick="prevStep(1)">&larr; Back</button>
+            <button type="button" class="btn" onclick="nextStep(3)">Continue &rarr;</button>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="form-step" id="step-3">
+          <h3>Step 3 of 3 - A few last things</h3>
+          <div class="form-grid">
+            <div class="field">
+              <label for="plan">Which plan are you interested in?</label>
+              <select id="plan" name="plan">
+                <option value="">Not sure yet</option>
+                <option>Starter ($57.29/mo)</option>
+                <option>Pro ($175.21/mo)</option>
+                <option>Team ($470.61/mo)</option>
+                <option>Enterprise / Custom</option>
+                <option>Just want to try for free first</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="phone">Phone number (optional)</label>
+              <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000">
+              <p class="form-note">Only for urgent tasks or complex project calls.</p>
+            </div>
+            <div class="field">
+              <label for="source">How did you hear about us?</label>
+              <select id="source" name="source">
+                <option value="">Select one</option>
+                <option>Google search</option>
+                <option>LinkedIn</option>
+                <option>Twitter / X</option>
+                <option>Friend or colleague referral</option>
+                <option>G2 or Capterra</option>
+                <option>Podcast</option>
+                <option>Newsletter</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="checkbox-row">
+                <input type="checkbox" name="newsletter">
+                <span>Send me the TaskIT org newsletter - productivity tips, case studies, and updates. Unsubscribe anytime.</span>
+              </label>
+            </div>
+            <div class="field">
+              <label class="checkbox-row">
+                <input type="checkbox" name="terms" required>
+                <span>I agree to TaskIT org's <a href="terms.html">Terms of Service</a> and <a href="privacy.html">Privacy Policy</a>. *</span>
+              </label>
+            </div>
+          </div>
+          <div class="form-step-actions">
+            <button type="button" class="btn btn--ghost" onclick="prevStep(2)">&larr; Back</button>
+            <button type="submit" class="btn btn--lg">Send &rarr; Get started</button>
+          </div>
+        </div>
+
+      </form>
+    </div>
+
+    <!-- SIDEBAR -->
+    <div>
+      <div class="contact-info-cards">
+        <div class="contact-info-card reveal">
+          <div class="contact-info-card__icon">EM</div>
+          <div>
+            <h4>Email us directly</h4>
+            <p>For quick questions or task submissions: <a href="mailto:hello@taskit.org">hello@taskit.org</a></p>
+          </div>
+        </div>
+        <div class="contact-info-card reveal">
+          <div class="contact-info-card__icon">CH</div>
+          <div>
+            <h4>Live chat</h4>
+            <p>Available Mon-Fri, 8am-8pm ET. Average response time: <strong>4 minutes</strong>.</p>
+          </div>
+        </div>
+        <div class="contact-info-card reveal">
+          <div class="contact-info-card__icon">PH</div>
+          <div>
+            <h4>Book a call</h4>
+            <p>Want to talk through your needs? <a href="contact.html">Schedule a 20-minute call</a> with our team.</p>
+          </div>
+        </div>
+        <div class="contact-info-card reveal">
+          <div class="contact-info-card__icon">HQ</div>
+          <div>
+            <h4>Headquarters</h4>
+            <p>535 Mission Street, Suite 1200<br>San Francisco, CA 94105</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hours-card reveal">
+        <h4>Office hours</h4>
+        <div class="hours-card__grid">
+          <span>Monday - Friday</span><strong>8am - 8pm ET</strong>
+          <span>Saturday</span><strong>10am - 4pm ET</strong>
+          <span>Sunday</span><strong class="muted">Pro &amp; Team only</strong>
+          <span>Holidays</span><strong class="muted">Pro &amp; Team only</strong>
+        </div>
+        <p>All times Eastern. Pro and Team plan members have access to our extended-hours crew.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section--alt">
+  <div class="container">
+    <div class="section__header reveal">
+      <div class="chip">FAQ</div>
+      <h2 class="section__title">Before you reach out</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-item__q">How do I submit a task? <span class="faq-icon">+</span></button>
+        <div class="faq-item__a"><p>You can submit tasks via the form above, by emailing hello@taskit.org, or through the chat widget. Once you're a client, you'll also get access to a private Slack channel for instant submissions.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-item__q">How quickly will someone reply to my message? <span class="faq-icon">+</span></button>
+        <div class="faq-item__a"><p>During business hours, most messages receive a reply within 15-30 minutes. Outside hours, we respond first thing the next business morning. Pro and Team members get priority replies.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-item__q">Can I submit multiple tasks at once? <span class="faq-icon">+</span></button>
+        <div class="faq-item__a"><p>Yes - Pro and Team plans support concurrent tasks. Just list them separately (or in priority order) and we'll triage and tackle them in sequence or in parallel based on your urgency.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-item__q">What if I'm not sure whether a task is within scope? <span class="faq-icon">+</span></button>
+        <div class="faq-item__a"><p>Just submit it and ask. We'd rather tell you we can't do something than have you not ask. We handle a huge range of tasks, and our team will always suggest the closest thing we can do if the exact request doesn't fit.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="index.html" class="logo">TaskIT <span>org</span></a>
+        <p>The world's most reliable task delegation service. Tell us what you need done - we'll make it happen.</p>
+        <div class="footer__social">
+          <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="Twitter"></a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+          <a href="https://www.instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram">ig</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Product</h4>
+        <a href="services.html">Services</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="index.html#how">How It Works</a>
+        <a href="integrations.html">Integrations</a>
+      </div>
+      <div class="footer__col">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="blog.html">Blog</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer__col">
+        <h4>Resources</h4>
+        <a href="help.html">Help Center</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="status.html">Status</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 TaskIT org. All rights reserved.</p>
+      <div class="footer__badges">
+        <span class="badge">SOC 2 Compliant</span>
+        <span class="badge">GDPR Ready</span>
+        <span class="badge">256-bit SSL</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="main.js"></script>
+</body>
+</html>
